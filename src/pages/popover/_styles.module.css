@@ -48,7 +48,7 @@
   }
 }
 
-:root:has(:popover-open) {
+:root:has(.drawer:popover-open) {
   overflow: hidden;
 }
 
